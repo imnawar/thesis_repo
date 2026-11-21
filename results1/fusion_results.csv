@@ -1,0 +1,4 @@
+run,text_model,image_model,modality,fusion,frozen,seed,best_epoch,alpha,n_params_trainable,train_minutes,test_accuracy,test_precision,test_recall,test_f1,test_macro_f1,test_auc,test_tn,test_fp,test_fn,test_tp
+marbert+vit-concat-s42,marbert,vit,both,concat,False,42,2,,250021121,0.8,0.9921,0.9844,0.998,0.9912,0.992,0.9999,625,8,1,504
+image-vit-s42,-,vit,image,-,False,42,5,,86785025,58.0,0.993,0.9863,0.998,0.9921,0.9929,0.9995,626,7,1,504
+marbert+vit-concat-top4-s42,marbert,vit,both,concat,False,top 4,42,1,,57495041,28.0,0.9921,0.9844,0.998,0.9912,0.992,0.9997,625,8,1,504

@@ -1,0 +1,616 @@
+seed,experiment,model,metric,value
+0,main,zero-shot (sim = fake score),accuracy,0.6663708961845608
+0,main,zero-shot (sim = fake score),precision,0.6243093922651933
+0,main,zero-shot (sim = fake score),recall,0.6634050880626223
+0,main,zero-shot (sim = fake score),f1,0.6432637571157496
+0,main,zero-shot (sim = fake score),auc,0.7332769969756271
+0,main,zero-shot (sim = real score),auc,0.2667230030243729
+0,main,text-only,accuracy,0.9494232475598935
+0,main,text-only,precision,0.9468503937007874
+0,main,text-only,recall,0.9412915851272016
+0,main,text-only,f1,0.9440628066732091
+0,main,text-only,auc,0.9901898492896536
+0,main,image-only,accuracy,0.9946761313220941
+0,main,image-only,precision,0.9960707269155207
+0,main,image-only,recall,0.9921722113502935
+0,main,image-only,f1,0.9941176470588236
+0,main,image-only,auc,0.9998824560957633
+0,main,image+text,accuracy,0.9937888198757764
+0,main,image+text,precision,0.9960629921259843
+0,main,image+text,recall,0.9902152641878669
+0,main,image+text,f1,0.9931305201177625
+0,main,image+text,auc,0.9998792792334867
+0,main,text-only (headline+caption),accuracy,0.9724933451641526
+0,main,text-only (headline+caption),precision,0.9669260700389105
+0,main,text-only (headline+caption),recall,0.9726027397260274
+0,main,text-only (headline+caption),f1,0.9697560975609756
+0,main,text-only (headline+caption),auc,0.9960861056751469
+0,main,image+text (headline+caption),accuracy,0.997338065661047
+0,main,image+text (headline+caption),precision,1.0
+0,main,image+text (headline+caption),recall,0.9941291585127201
+0,main,image+text (headline+caption),f1,0.9970559371933267
+0,main,image+text (headline+caption),auc,0.9999205784430832
+0,main,surface features (LogReg),accuracy,0.7604259094942325
+0,main,surface features (LogReg),precision,0.7808857808857809
+0,main,surface features (LogReg),recall,0.6555772994129159
+0,main,surface features (LogReg),f1,0.7127659574468085
+0,main,surface features (LogReg),auc,0.838226230716446
+0,main,headline length only (LogReg),accuracy,0.6255545696539485
+0,main,headline length only (LogReg),precision,0.656140350877193
+0,main,headline length only (LogReg),recall,0.3659491193737769
+0,main,headline length only (LogReg),f1,0.46984924623115576
+0,main,headline length only (LogReg),auc,0.6871473682872901
+0,cross-gen gpt-4.1 -> gpt-4.1,text-only,accuracy,0.9501625135427952
+0,cross-gen gpt-4.1 -> gpt-4.1,text-only,precision,0.9223300970873787
+0,cross-gen gpt-4.1 -> gpt-4.1,text-only,recall,0.9283387622149837
+0,cross-gen gpt-4.1 -> gpt-4.1,text-only,f1,0.9253246753246753
+0,cross-gen gpt-4.1 -> gpt-4.1,text-only,auc,0.9911322390964085
+0,cross-gen gpt-4.1 -> gpt-4.1,image-only,accuracy,0.9934994582881906
+0,cross-gen gpt-4.1 -> gpt-4.1,image-only,precision,0.9966996699669967
+0,cross-gen gpt-4.1 -> gpt-4.1,image-only,recall,0.9837133550488599
+0,cross-gen gpt-4.1 -> gpt-4.1,image-only,f1,0.9901639344262295
+0,cross-gen gpt-4.1 -> gpt-4.1,image-only,auc,0.9998942425652523
+0,cross-gen gpt-4.1 -> gpt-4.1,image+text,accuracy,0.9978331527627302
+0,cross-gen gpt-4.1 -> gpt-4.1,image+text,precision,0.9935275080906149
+0,cross-gen gpt-4.1 -> gpt-4.1,image+text,recall,1.0
+0,cross-gen gpt-4.1 -> gpt-4.1,image+text,f1,0.9967532467532467
+0,cross-gen gpt-4.1 -> gpt-4.1,image+text,auc,0.9999259697956766
+0,cross-gen gpt-4.1 -> gemini,text-only,accuracy,0.9402439024390243
+0,cross-gen gpt-4.1 -> gemini,text-only,precision,0.8817733990147784
+0,cross-gen gpt-4.1 -> gemini,text-only,recall,0.8774509803921569
+0,cross-gen gpt-4.1 -> gemini,text-only,f1,0.8796068796068796
+0,cross-gen gpt-4.1 -> gemini,text-only,auc,0.9832171504965622
+0,cross-gen gpt-4.1 -> gemini,image-only,accuracy,0.9939024390243902
+0,cross-gen gpt-4.1 -> gemini,image-only,precision,0.9950248756218906
+0,cross-gen gpt-4.1 -> gemini,image-only,recall,0.9803921568627451
+0,cross-gen gpt-4.1 -> gemini,image-only,f1,0.9876543209876543
+0,cross-gen gpt-4.1 -> gemini,image-only,auc,0.9996976063152533
+0,cross-gen gpt-4.1 -> gemini,image+text,accuracy,0.9926829268292683
+0,cross-gen gpt-4.1 -> gemini,image+text,precision,0.9900990099009901
+0,cross-gen gpt-4.1 -> gemini,image+text,recall,0.9803921568627451
+0,cross-gen gpt-4.1 -> gemini,image+text,f1,0.9852216748768473
+0,cross-gen gpt-4.1 -> gemini,image+text,auc,0.9996737331296155
+0,cross-gen gemini -> gemini,text-only,accuracy,0.95
+0,cross-gen gemini -> gemini,text-only,precision,0.8755760368663594
+0,cross-gen gemini -> gemini,text-only,recall,0.9313725490196079
+0,cross-gen gemini -> gemini,text-only,f1,0.9026128266033254
+0,cross-gen gemini -> gemini,text-only,auc,0.9902517825311943
+0,cross-gen gemini -> gemini,image-only,accuracy,0.9975609756097561
+0,cross-gen gemini -> gemini,image-only,precision,1.0
+0,cross-gen gemini -> gemini,image-only,recall,0.9901960784313726
+0,cross-gen gemini -> gemini,image-only,f1,0.9950738916256158
+0,cross-gen gemini -> gemini,image-only,auc,0.9998885918003566
+0,cross-gen gemini -> gemini,image+text,accuracy,0.9902439024390244
+0,cross-gen gemini -> gemini,image+text,precision,0.9851485148514851
+0,cross-gen gemini -> gemini,image+text,recall,0.9754901960784313
+0,cross-gen gemini -> gemini,image+text,f1,0.9802955665024631
+0,cross-gen gemini -> gemini,image+text,auc,0.9997055640437993
+0,cross-gen gemini -> gpt-4.1,text-only,accuracy,0.9252437703141928
+0,cross-gen gemini -> gpt-4.1,text-only,precision,0.9075342465753424
+0,cross-gen gemini -> gpt-4.1,text-only,recall,0.8631921824104235
+0,cross-gen gemini -> gpt-4.1,text-only,f1,0.8848080133555927
+0,cross-gen gemini -> gpt-4.1,text-only,auc,0.9755647447015525
+0,cross-gen gemini -> gpt-4.1,image-only,accuracy,0.9967497291440953
+0,cross-gen gemini -> gpt-4.1,image-only,precision,1.0
+0,cross-gen gemini -> gpt-4.1,image-only,recall,0.990228013029316
+0,cross-gen gemini -> gpt-4.1,image-only,f1,0.9950900163666121
+0,cross-gen gemini -> gpt-4.1,image-only,auc,0.999793773002242
+0,cross-gen gemini -> gpt-4.1,image+text,accuracy,0.991332611050921
+0,cross-gen gemini -> gpt-4.1,image+text,precision,0.9901639344262295
+0,cross-gen gemini -> gpt-4.1,image+text,recall,0.9837133550488599
+0,cross-gen gemini -> gpt-4.1,image+text,f1,0.9869281045751634
+0,cross-gen gemini -> gpt-4.1,image+text,auc,0.9995505309023224
+0,"unseen generator (Claude, text only)",text-only,accuracy,0.9350460494425594
+0,"unseen generator (Claude, text only)",text-only,precision,0.9802487198244331
+0,"unseen generator (Claude, text only)",text-only,recall,0.9260539046302695
+0,"unseen generator (Claude, text only)",text-only,f1,0.9523809523809523
+0,"unseen generator (Claude, text only)",text-only,auc,0.9879374253942326
+0,"unseen generator (Claude, text only)",text-only: recall on seen generators (test),recall,0.9412915851272016
+0,mismatched pairs,real text + real image,pred_fake_rate,0.003913894324853229
+0,mismatched pairs,fake text + fake image,pred_fake_rate,0.9902152641878669
+0,mismatched pairs,real text + fake image,pred_fake_rate,0.6320939334637965
+0,mismatched pairs,fake text + real image,pred_fake_rate,0.0958904109589041
+0,style tier: standard,image-only,recall,0.9931506849315068
+0,style tier: standard,image-only,n,438.0
+0,style tier: high,image-only,recall,1.0
+0,style tier: high,image-only,n,52.0
+0,style tier: low,image-only,recall,0.9523809523809523
+0,style tier: low,image-only,n,21.0
+0,style tier: standard,image+text,recall,0.9908675799086758
+0,style tier: standard,image+text,n,438.0
+0,style tier: high,image+text,recall,1.0
+0,style tier: high,image+text,n,52.0
+0,style tier: low,image+text,recall,0.9523809523809523
+0,style tier: low,image+text,n,21.0
+1,main,zero-shot (sim = fake score),accuracy,0.6568100358422939
+1,main,zero-shot (sim = fake score),precision,0.6053511705685619
+1,main,zero-shot (sim = fake score),recall,0.7111984282907662
+1,main,zero-shot (sim = fake score),f1,0.6540198735320687
+1,main,zero-shot (sim = fake score),auc,0.7243359237190214
+1,main,zero-shot (sim = real score),auc,0.2756640762809786
+1,main,text-only,accuracy,0.942652329749104
+1,main,text-only,precision,0.9458917835671342
+1,main,text-only,recall,0.9273084479371316
+1,main,text-only,f1,0.9365079365079365
+1,main,text-only,auc,0.9893385292089991
+1,main,image-only,accuracy,0.996415770609319
+1,main,image-only,precision,0.9980276134122288
+1,main,image-only,recall,0.9941060903732809
+1,main,image-only,f1,0.9960629921259843
+1,main,image-only,auc,0.9999482138637961
+1,main,image+text,accuracy,0.9937275985663082
+1,main,image+text,precision,0.990234375
+1,main,image+text,recall,0.9960707269155207
+1,main,image+text,f1,0.9931439764936337
+1,main,image+text,auc,0.9998802445600282
+1,main,text-only (headline+caption),accuracy,0.9704301075268817
+1,main,text-only (headline+caption),precision,0.968503937007874
+1,main,text-only (headline+caption),recall,0.9666011787819253
+1,main,text-only (headline+caption),f1,0.967551622418879
+1,main,text-only (headline+caption),auc,0.9954363467470215
+1,main,image+text (headline+caption),accuracy,0.996415770609319
+1,main,image+text (headline+caption),precision,0.9941291585127201
+1,main,image+text (headline+caption),recall,0.9980353634577603
+1,main,image+text (headline+caption),f1,0.996078431372549
+1,main,image+text (headline+caption),auc,0.9999643970313598
+1,main,surface features (LogReg),accuracy,0.7697132616487455
+1,main,surface features (LogReg),precision,0.78125
+1,main,surface features (LogReg),recall,0.68762278978389
+1,main,surface features (LogReg),f1,0.7314524555903866
+1,main,surface features (LogReg),auc,0.8484753837838188
+1,main,headline length only (LogReg),accuracy,0.6353046594982079
+1,main,headline length only (LogReg),precision,0.5951492537313433
+1,main,headline length only (LogReg),recall,0.6267190569744597
+1,main,headline length only (LogReg),f1,0.6105263157894737
+1,main,headline length only (LogReg),auc,0.682940999407696
+1,cross-gen gpt-4.1 -> gpt-4.1,text-only,accuracy,0.9539842873176206
+1,cross-gen gpt-4.1 -> gpt-4.1,text-only,precision,0.9204152249134948
+1,cross-gen gpt-4.1 -> gpt-4.1,text-only,recall,0.9366197183098591
+1,cross-gen gpt-4.1 -> gpt-4.1,text-only,f1,0.9284467713787086
+1,cross-gen gpt-4.1 -> gpt-4.1,text-only,auc,0.9920122050258718
+1,cross-gen gpt-4.1 -> gpt-4.1,image-only,accuracy,0.9932659932659933
+1,cross-gen gpt-4.1 -> gpt-4.1,image-only,precision,0.986013986013986
+1,cross-gen gpt-4.1 -> gpt-4.1,image-only,recall,0.9929577464788732
+1,cross-gen gpt-4.1 -> gpt-4.1,image-only,f1,0.9894736842105263
+1,cross-gen gpt-4.1 -> gpt-4.1,image-only,auc,0.9998723809081839
+1,cross-gen gpt-4.1 -> gpt-4.1,image+text,accuracy,0.9932659932659933
+1,cross-gen gpt-4.1 -> gpt-4.1,image+text,precision,0.986013986013986
+1,cross-gen gpt-4.1 -> gpt-4.1,image+text,recall,0.9929577464788732
+1,cross-gen gpt-4.1 -> gpt-4.1,image+text,f1,0.9894736842105263
+1,cross-gen gpt-4.1 -> gpt-4.1,image+text,auc,0.9998491774369445
+1,cross-gen gpt-4.1 -> gemini,text-only,accuracy,0.9338942307692307
+1,cross-gen gpt-4.1 -> gemini,text-only,precision,0.8935185185185185
+1,cross-gen gpt-4.1 -> gemini,text-only,recall,0.8577777777777778
+1,cross-gen gpt-4.1 -> gemini,text-only,f1,0.8752834467120182
+1,cross-gen gpt-4.1 -> gemini,text-only,auc,0.9782244188174996
+1,cross-gen gpt-4.1 -> gemini,image-only,accuracy,0.9927884615384616
+1,cross-gen gpt-4.1 -> gemini,image-only,precision,0.9823788546255506
+1,cross-gen gpt-4.1 -> gemini,image-only,recall,0.9911111111111112
+1,cross-gen gpt-4.1 -> gemini,image-only,f1,0.9867256637168141
+1,cross-gen gpt-4.1 -> gemini,image-only,auc,0.9998242723778143
+1,cross-gen gpt-4.1 -> gemini,image+text,accuracy,0.9927884615384616
+1,cross-gen gpt-4.1 -> gemini,image+text,precision,0.9823788546255506
+1,cross-gen gpt-4.1 -> gemini,image+text,recall,0.9911111111111112
+1,cross-gen gpt-4.1 -> gemini,image+text,f1,0.9867256637168141
+1,cross-gen gpt-4.1 -> gemini,image+text,auc,0.9997364085667216
+1,cross-gen gemini -> gemini,text-only,accuracy,0.9447115384615384
+1,cross-gen gemini -> gemini,text-only,precision,0.9408866995073891
+1,cross-gen gemini -> gemini,text-only,recall,0.8488888888888889
+1,cross-gen gemini -> gemini,text-only,f1,0.8925233644859814
+1,cross-gen gemini -> gemini,text-only,auc,0.9884825187625847
+1,cross-gen gemini -> gemini,image-only,accuracy,0.9951923076923077
+1,cross-gen gemini -> gemini,image-only,precision,0.9911111111111112
+1,cross-gen gemini -> gemini,image-only,recall,0.9911111111111112
+1,cross-gen gemini -> gemini,image-only,f1,0.9911111111111112
+1,cross-gen gemini -> gemini,image-only,auc,0.999890170236134
+1,cross-gen gemini -> gemini,image+text,accuracy,0.9891826923076923
+1,cross-gen gemini -> gemini,image+text,precision,0.9864864864864865
+1,cross-gen gemini -> gemini,image+text,recall,0.9733333333333334
+1,cross-gen gemini -> gemini,image+text,f1,0.9798657718120806
+1,cross-gen gemini -> gemini,image+text,auc,0.9995826468973091
+1,cross-gen gemini -> gpt-4.1,text-only,accuracy,0.9270482603815937
+1,cross-gen gemini -> gpt-4.1,text-only,precision,0.9506172839506173
+1,cross-gen gemini -> gpt-4.1,text-only,recall,0.8133802816901409
+1,cross-gen gemini -> gpt-4.1,text-only,f1,0.8766603415559773
+1,cross-gen gemini -> gpt-4.1,text-only,auc,0.9789254472469081
+1,cross-gen gemini -> gpt-4.1,image-only,accuracy,0.9910213243546577
+1,cross-gen gemini -> gpt-4.1,image-only,precision,0.9928571428571429
+1,cross-gen gemini -> gpt-4.1,image-only,recall,0.9788732394366197
+1,cross-gen gemini -> gpt-4.1,image-only,f1,0.9858156028368794
+1,cross-gen gemini -> gpt-4.1,image-only,auc,0.9996635496670302
+1,cross-gen gemini -> gpt-4.1,image+text,accuracy,0.9831649831649831
+1,cross-gen gemini -> gpt-4.1,image+text,precision,0.9890909090909091
+1,cross-gen gemini -> gpt-4.1,image+text,recall,0.9577464788732394
+1,cross-gen gemini -> gpt-4.1,image+text,f1,0.9731663685152058
+1,cross-gen gemini -> gpt-4.1,image+text,auc,0.99900805160452
+1,"unseen generator (Claude, text only)",text-only,accuracy,0.936222005842259
+1,"unseen generator (Claude, text only)",text-only,precision,0.9802919708029197
+1,"unseen generator (Claude, text only)",text-only,recall,0.9281271596406357
+1,"unseen generator (Claude, text only)",text-only,f1,0.9534966276180333
+1,"unseen generator (Claude, text only)",text-only,auc,0.9881593343724276
+1,"unseen generator (Claude, text only)",text-only: recall on seen generators (test),recall,0.9273084479371316
+1,mismatched pairs,real text + real image,pred_fake_rate,0.007858546168958742
+1,mismatched pairs,fake text + fake image,pred_fake_rate,0.9960707269155207
+1,mismatched pairs,real text + fake image,pred_fake_rate,0.7053045186640472
+1,mismatched pairs,fake text + real image,pred_fake_rate,0.10805500982318271
+1,style tier: standard,image-only,recall,0.9931818181818182
+1,style tier: standard,image-only,n,440.0
+1,style tier: high,image-only,recall,1.0
+1,style tier: high,image-only,n,50.0
+1,style tier: low,image-only,recall,1.0
+1,style tier: low,image-only,n,19.0
+1,style tier: standard,image+text,recall,0.9954545454545455
+1,style tier: standard,image+text,n,440.0
+1,style tier: high,image+text,recall,1.0
+1,style tier: high,image+text,n,50.0
+1,style tier: low,image+text,recall,1.0
+1,style tier: low,image+text,n,19.0
+2,main,zero-shot (sim = fake score),accuracy,0.6780402449693789
+2,main,zero-shot (sim = fake score),precision,0.6242774566473989
+2,main,zero-shot (sim = fake score),recall,0.6519114688128773
+2,main,zero-shot (sim = fake score),f1,0.6377952755905512
+2,main,zero-shot (sim = fake score),auc,0.7307747413272202
+2,main,zero-shot (sim = real score),auc,0.2692252586727797
+2,main,text-only,accuracy,0.9431321084864392
+2,main,text-only,precision,0.9462809917355371
+2,main,text-only,recall,0.9215291750503019
+2,main,text-only,f1,0.9337410805300713
+2,main,text-only,auc,0.9898929178787897
+2,main,image-only,accuracy,0.994750656167979
+2,main,image-only,precision,0.993963782696177
+2,main,image-only,recall,0.993963782696177
+2,main,image-only,f1,0.993963782696177
+2,main,image-only,auc,0.9998878721243871
+2,main,image+text,accuracy,0.9973753280839895
+2,main,image+text,precision,0.994
+2,main,image+text,recall,1.0
+2,main,image+text,f1,0.9969909729187563
+2,main,image+text,auc,0.9999750826943082
+2,main,text-only (headline+caption),accuracy,0.9728783902012248
+2,main,text-only (headline+caption),precision,0.9755102040816327
+2,main,text-only (headline+caption),recall,0.9617706237424547
+2,main,text-only (headline+caption),f1,0.9685916919959473
+2,main,text-only (headline+caption),auc,0.9946209766337966
+2,main,image+text (headline+caption),accuracy,0.9991251093613298
+2,main,image+text (headline+caption),precision,0.9979919678714859
+2,main,image+text (headline+caption),recall,1.0
+2,main,image+text (headline+caption),f1,0.9989949748743718
+2,main,image+text (headline+caption),auc,0.9999968853367885
+2,main,surface features (LogReg),accuracy,0.7655293088363955
+2,main,surface features (LogReg),precision,0.7681498829039812
+2,main,surface features (LogReg),recall,0.6599597585513078
+2,main,surface features (LogReg),f1,0.70995670995671
+2,main,surface features (LogReg),auc,0.8451887797372469
+2,main,headline length only (LogReg),accuracy,0.6666666666666666
+2,main,headline length only (LogReg),precision,0.6082089552238806
+2,main,headline length only (LogReg),recall,0.6559356136820925
+2,main,headline length only (LogReg),f1,0.6311713455953534
+2,main,headline length only (LogReg),auc,0.7115058773694801
+2,cross-gen gpt-4.1 -> gpt-4.1,text-only,accuracy,0.9508547008547008
+2,cross-gen gpt-4.1 -> gpt-4.1,text-only,precision,0.9206896551724137
+2,cross-gen gpt-4.1 -> gpt-4.1,text-only,recall,0.9206896551724137
+2,cross-gen gpt-4.1 -> gpt-4.1,text-only,f1,0.9206896551724137
+2,cross-gen gpt-4.1 -> gpt-4.1,text-only,auc,0.9916515426497278
+2,cross-gen gpt-4.1 -> gpt-4.1,image-only,accuracy,0.9935897435897436
+2,cross-gen gpt-4.1 -> gpt-4.1,image-only,precision,0.9930555555555556
+2,cross-gen gpt-4.1 -> gpt-4.1,image-only,recall,0.9862068965517241
+2,cross-gen gpt-4.1 -> gpt-4.1,image-only,f1,0.9896193771626297
+2,cross-gen gpt-4.1 -> gpt-4.1,image-only,auc,0.9996957403651117
+2,cross-gen gpt-4.1 -> gpt-4.1,image+text,accuracy,0.9967948717948718
+2,cross-gen gpt-4.1 -> gpt-4.1,image+text,precision,0.993127147766323
+2,cross-gen gpt-4.1 -> gpt-4.1,image+text,recall,0.996551724137931
+2,cross-gen gpt-4.1 -> gpt-4.1,image+text,f1,0.9948364888123924
+2,cross-gen gpt-4.1 -> gpt-4.1,image+text,auc,0.9999679726700117
+2,cross-gen gpt-4.1 -> gemini,text-only,accuracy,0.94021101992966
+2,cross-gen gpt-4.1 -> gemini,text-only,precision,0.8861386138613861
+2,cross-gen gpt-4.1 -> gemini,text-only,recall,0.8647342995169082
+2,cross-gen gpt-4.1 -> gemini,text-only,f1,0.8753056234718827
+2,cross-gen gpt-4.1 -> gemini,text-only,auc,0.9848491646849433
+2,cross-gen gpt-4.1 -> gemini,image-only,accuracy,0.9941383352872216
+2,cross-gen gpt-4.1 -> gemini,image-only,precision,0.9902912621359223
+2,cross-gen gpt-4.1 -> gemini,image-only,recall,0.9855072463768116
+2,cross-gen gpt-4.1 -> gemini,image-only,f1,0.9878934624697336
+2,cross-gen gpt-4.1 -> gemini,image-only,auc,0.9997158283603297
+2,cross-gen gpt-4.1 -> gemini,image+text,accuracy,0.9953106682297772
+2,cross-gen gpt-4.1 -> gemini,image+text,precision,0.9903381642512077
+2,cross-gen gpt-4.1 -> gemini,image+text,recall,0.9903381642512077
+2,cross-gen gpt-4.1 -> gemini,image+text,f1,0.9903381642512077
+2,cross-gen gpt-4.1 -> gemini,image+text,auc,0.9999326961906043
+2,cross-gen gemini -> gemini,text-only,accuracy,0.9613130128956624
+2,cross-gen gemini -> gemini,text-only,precision,0.9223300970873787
+2,cross-gen gemini -> gemini,text-only,recall,0.9178743961352657
+2,cross-gen gemini -> gemini,text-only,f1,0.9200968523002422
+2,cross-gen gemini -> gemini,text-only,auc,0.9900240798073616
+2,cross-gen gemini -> gemini,image-only,accuracy,0.9929660023446659
+2,cross-gen gemini -> gemini,image-only,precision,0.9855072463768116
+2,cross-gen gemini -> gemini,image-only,recall,0.9855072463768116
+2,cross-gen gemini -> gemini,image-only,f1,0.9855072463768116
+2,cross-gen gemini -> gemini,image-only,auc,0.9998728705822528
+2,cross-gen gemini -> gemini,image+text,accuracy,0.9953106682297772
+2,cross-gen gemini -> gemini,image+text,precision,0.9951219512195122
+2,cross-gen gemini -> gemini,image+text,recall,0.9855072463768116
+2,cross-gen gemini -> gemini,image+text,f1,0.9902912621359223
+2,cross-gen gemini -> gemini,image+text,auc,0.9999401743916484
+2,cross-gen gemini -> gpt-4.1,text-only,accuracy,0.9209401709401709
+2,cross-gen gemini -> gpt-4.1,text-only,precision,0.9354838709677419
+2,cross-gen gemini -> gpt-4.1,text-only,recall,0.8
+2,cross-gen gemini -> gpt-4.1,text-only,f1,0.862453531598513
+2,cross-gen gemini -> gpt-4.1,text-only,auc,0.980399274047187
+2,cross-gen gemini -> gpt-4.1,image-only,accuracy,0.9935897435897436
+2,cross-gen gemini -> gpt-4.1,image-only,precision,0.9896551724137931
+2,cross-gen gemini -> gpt-4.1,image-only,recall,0.9896551724137931
+2,cross-gen gemini -> gpt-4.1,image-only,f1,0.9896551724137931
+2,cross-gen gemini -> gpt-4.1,image-only,auc,0.9998932422333725
+2,cross-gen gemini -> gpt-4.1,image+text,accuracy,0.9925213675213675
+2,cross-gen gemini -> gpt-4.1,image+text,precision,0.9964912280701754
+2,cross-gen gemini -> gpt-4.1,image+text,recall,0.9793103448275862
+2,cross-gen gemini -> gpt-4.1,image+text,f1,0.9878260869565217
+2,cross-gen gemini -> gpt-4.1,image+text,auc,0.9999252695633608
+2,"unseen generator (Claude, text only)",text-only,accuracy,0.9374104156712852
+2,"unseen generator (Claude, text only)",text-only,precision,0.9809941520467836
+2,"unseen generator (Claude, text only)",text-only,recall,0.9274360746371804
+2,"unseen generator (Claude, text only)",text-only,f1,0.9534635879218473
+2,"unseen generator (Claude, text only)",text-only,auc,0.9874631189543435
+2,"unseen generator (Claude, text only)",text-only: recall on seen generators (test),recall,0.9215291750503019
+2,mismatched pairs,real text + real image,pred_fake_rate,0.002012072434607646
+2,mismatched pairs,fake text + fake image,pred_fake_rate,1.0
+2,mismatched pairs,real text + fake image,pred_fake_rate,0.7505030181086519
+2,mismatched pairs,fake text + real image,pred_fake_rate,0.11670020120724346
+2,style tier: standard,image-only,recall,0.995085995085995
+2,style tier: standard,image-only,n,407.0
+2,style tier: high,image-only,recall,1.0
+2,style tier: high,image-only,n,67.0
+2,style tier: low,image-only,recall,0.9565217391304348
+2,style tier: low,image-only,n,23.0
+2,style tier: standard,image+text,recall,1.0
+2,style tier: standard,image+text,n,407.0
+2,style tier: high,image+text,recall,1.0
+2,style tier: high,image+text,n,67.0
+2,style tier: low,image+text,recall,1.0
+2,style tier: low,image+text,n,23.0
+3,main,zero-shot (sim = fake score),accuracy,0.6781914893617021
+3,main,zero-shot (sim = fake score),precision,0.6382978723404256
+3,main,zero-shot (sim = fake score),recall,0.6085192697768763
+3,main,zero-shot (sim = fake score),f1,0.6230529595015576
+3,main,zero-shot (sim = fake score),auc,0.7250131765983612
+3,main,zero-shot (sim = real score),auc,0.2749868234016387
+3,main,text-only,accuracy,0.9476950354609929
+3,main,text-only,precision,0.9392712550607287
+3,main,text-only,recall,0.9411764705882353
+3,main,text-only,f1,0.9402228976697061
+3,main,text-only,auc,0.9898548178435099
+3,main,image-only,accuracy,0.9946808510638298
+3,main,image-only,precision,0.9939148073022313
+3,main,image-only,recall,0.9939148073022313
+3,main,image-only,f1,0.9939148073022313
+3,main,image-only,auc,0.9998945872131095
+3,main,image+text,accuracy,0.9964539007092199
+3,main,image+text,precision,0.9959432048681541
+3,main,image+text,recall,0.9959432048681541
+3,main,image+text,f1,0.9959432048681541
+3,main,image+text,auc,0.999891392886234
+3,main,text-only (headline+caption),accuracy,0.975177304964539
+3,main,text-only (headline+caption),precision,0.9659318637274549
+3,main,text-only (headline+caption),recall,0.9776876267748479
+3,main,text-only (headline+caption),f1,0.9717741935483871
+3,main,text-only (headline+caption),auc,0.9971570490808324
+3,main,image+text (headline+caption),accuracy,0.99822695035461
+3,main,image+text (headline+caption),precision,0.9979716024340771
+3,main,image+text (headline+caption),recall,0.9979716024340771
+3,main,image+text (headline+caption),f1,0.9979716024340771
+3,main,image+text (headline+caption),auc,0.9999616680774943
+3,main,surface features (LogReg),accuracy,0.7845744680851063
+3,main,surface features (LogReg),precision,0.7853881278538812
+3,main,surface features (LogReg),recall,0.6977687626774848
+3,main,surface features (LogReg),f1,0.7389903329752954
+3,main,surface features (LogReg),auc,0.8617559214834453
+3,main,headline length only (LogReg),accuracy,0.6400709219858156
+3,main,headline length only (LogReg),precision,0.5764499121265377
+3,main,headline length only (LogReg),recall,0.665314401622718
+3,main,headline length only (LogReg),f1,0.6177024482109228
+3,main,headline length only (LogReg),auc,0.7031448148088995
+3,cross-gen gpt-4.1 -> gpt-4.1,text-only,accuracy,0.9582875960482986
+3,cross-gen gpt-4.1 -> gpt-4.1,text-only,precision,0.925
+3,cross-gen gpt-4.1 -> gpt-4.1,text-only,recall,0.9384057971014492
+3,cross-gen gpt-4.1 -> gpt-4.1,text-only,f1,0.9316546762589928
+3,cross-gen gpt-4.1 -> gpt-4.1,text-only,auc,0.9923085701243867
+3,cross-gen gpt-4.1 -> gpt-4.1,image-only,accuracy,0.9967069154774972
+3,cross-gen gpt-4.1 -> gpt-4.1,image-only,precision,0.9927797833935018
+3,cross-gen gpt-4.1 -> gpt-4.1,image-only,recall,0.9963768115942029
+3,cross-gen gpt-4.1 -> gpt-4.1,image-only,f1,0.9945750452079566
+3,cross-gen gpt-4.1 -> gpt-4.1,image-only,auc,0.9998858838297386
+3,cross-gen gpt-4.1 -> gpt-4.1,image+text,accuracy,0.9978046103183315
+3,cross-gen gpt-4.1 -> gpt-4.1,image+text,precision,0.9928057553956835
+3,cross-gen gpt-4.1 -> gpt-4.1,image+text,recall,1.0
+3,cross-gen gpt-4.1 -> gpt-4.1,image+text,f1,0.9963898916967509
+3,cross-gen gpt-4.1 -> gpt-4.1,image+text,auc,0.9998858838297388
+3,cross-gen gpt-4.1 -> gemini,text-only,accuracy,0.9354460093896714
+3,cross-gen gpt-4.1 -> gemini,text-only,precision,0.8970588235294118
+3,cross-gen gpt-4.1 -> gemini,text-only,recall,0.8433179723502304
+3,cross-gen gpt-4.1 -> gemini,text-only,f1,0.8693586698337292
+3,cross-gen gpt-4.1 -> gemini,text-only,auc,0.9774520120468813
+3,cross-gen gpt-4.1 -> gemini,image-only,accuracy,0.994131455399061
+3,cross-gen gpt-4.1 -> gemini,image-only,precision,0.9907407407407407
+3,cross-gen gpt-4.1 -> gemini,image-only,recall,0.9861751152073732
+3,cross-gen gpt-4.1 -> gemini,image-only,f1,0.9884526558891455
+3,cross-gen gpt-4.1 -> gemini,image-only,auc,0.9997605138067419
+3,cross-gen gpt-4.1 -> gemini,image+text,accuracy,0.9953051643192489
+3,cross-gen gpt-4.1 -> gemini,image+text,precision,0.9907834101382489
+3,cross-gen gpt-4.1 -> gemini,image+text,recall,0.9907834101382489
+3,cross-gen gpt-4.1 -> gemini,image+text,f1,0.9907834101382489
+3,cross-gen gpt-4.1 -> gemini,image+text,auc,0.9997314851772561
+3,cross-gen gemini -> gemini,text-only,accuracy,0.9507042253521126
+3,cross-gen gemini -> gemini,text-only,precision,0.9032258064516129
+3,cross-gen gemini -> gemini,text-only,recall,0.9032258064516129
+3,cross-gen gemini -> gemini,text-only,f1,0.9032258064516129
+3,cross-gen gemini -> gemini,text-only,auc,0.9902246090206466
+3,cross-gen gemini -> gemini,image-only,accuracy,0.9953051643192489
+3,cross-gen gemini -> gemini,image-only,precision,0.9953488372093023
+3,cross-gen gemini -> gemini,image-only,recall,0.9861751152073732
+3,cross-gen gemini -> gemini,image-only,f1,0.9907407407407407
+3,cross-gen gemini -> gemini,image-only,auc,0.9998113139083421
+3,cross-gen gemini -> gemini,image+text,accuracy,0.9953051643192489
+3,cross-gen gemini -> gemini,image+text,precision,0.9953488372093023
+3,cross-gen gemini -> gemini,image+text,recall,0.9861751152073732
+3,cross-gen gemini -> gemini,image+text,f1,0.9907407407407407
+3,cross-gen gemini -> gemini,image+text,auc,0.9997822852788563
+3,cross-gen gemini -> gpt-4.1,text-only,accuracy,0.9396267837541163
+3,cross-gen gemini -> gpt-4.1,text-only,precision,0.9201520912547528
+3,cross-gen gemini -> gpt-4.1,text-only,recall,0.8768115942028986
+3,cross-gen gemini -> gpt-4.1,text-only,f1,0.8979591836734694
+3,cross-gen gemini -> gpt-4.1,text-only,auc,0.9836756818441172
+3,cross-gen gemini -> gpt-4.1,image-only,accuracy,0.9978046103183315
+3,cross-gen gemini -> gpt-4.1,image-only,precision,0.9963768115942029
+3,cross-gen gemini -> gpt-4.1,image-only,recall,0.9963768115942029
+3,cross-gen gemini -> gpt-4.1,image-only,f1,0.9963768115942029
+3,cross-gen gemini -> gpt-4.1,image-only,auc,0.9998858838297388
+3,cross-gen gemini -> gpt-4.1,image+text,accuracy,0.995609220636663
+3,cross-gen gemini -> gpt-4.1,image+text,precision,0.9963503649635036
+3,cross-gen gemini -> gpt-4.1,image+text,recall,0.9891304347826086
+3,cross-gen gemini -> gpt-4.1,image+text,f1,0.9927272727272727
+3,cross-gen gemini -> gpt-4.1,image+text,auc,0.9997147095743467
+3,"unseen generator (Claude, text only)",text-only,accuracy,0.9341978866474544
+3,"unseen generator (Claude, text only)",text-only,precision,0.9781021897810219
+3,"unseen generator (Claude, text only)",text-only,recall,0.9260539046302695
+3,"unseen generator (Claude, text only)",text-only,f1,0.9513667021654242
+3,"unseen generator (Claude, text only)",text-only,auc,0.9882744097208995
+3,"unseen generator (Claude, text only)",text-only: recall on seen generators (test),recall,0.9411764705882353
+3,mismatched pairs,real text + real image,pred_fake_rate,0.004056795131845842
+3,mismatched pairs,fake text + fake image,pred_fake_rate,0.9959432048681541
+3,mismatched pairs,real text + fake image,pred_fake_rate,0.6977687626774848
+3,mismatched pairs,fake text + real image,pred_fake_rate,0.11764705882352941
+3,style tier: standard,image-only,recall,0.9927710843373494
+3,style tier: standard,image-only,n,415.0
+3,style tier: high,image-only,recall,1.0
+3,style tier: high,image-only,n,59.0
+3,style tier: low,image-only,recall,1.0
+3,style tier: low,image-only,n,19.0
+3,style tier: standard,image+text,recall,0.9951807228915662
+3,style tier: standard,image+text,n,415.0
+3,style tier: high,image+text,recall,1.0
+3,style tier: high,image+text,n,59.0
+3,style tier: low,image+text,recall,1.0
+3,style tier: low,image+text,n,19.0
+4,main,zero-shot (sim = fake score),accuracy,0.6766519823788546
+4,main,zero-shot (sim = fake score),precision,0.6179159049360147
+4,main,zero-shot (sim = fake score),recall,0.6814516129032258
+4,main,zero-shot (sim = fake score),f1,0.6481303930968361
+4,main,zero-shot (sim = fake score),auc,0.7398373214195568
+4,main,zero-shot (sim = real score),auc,0.26016267858044323
+4,main,text-only,accuracy,0.9400881057268723
+4,main,text-only,precision,0.9421487603305785
+4,main,text-only,recall,0.9193548387096774
+4,main,text-only,f1,0.9306122448979591
+4,main,text-only,auc,0.9883480993487808
+4,main,image-only,accuracy,0.9964757709251101
+4,main,image-only,precision,0.9959677419354839
+4,main,image-only,recall,0.9959677419354839
+4,main,image-only,f1,0.9959677419354839
+4,main,image-only,auc,0.9997949164521177
+4,main,image+text,accuracy,0.9973568281938326
+4,main,image+text,precision,0.997979797979798
+4,main,image+text,recall,0.9959677419354839
+4,main,image+text,f1,0.9969727547931383
+4,main,image+text,auc,0.9999179665808471
+4,main,text-only (headline+caption),accuracy,0.9674008810572687
+4,main,text-only (headline+caption),precision,0.9599198396793587
+4,main,text-only (headline+caption),recall,0.9657258064516129
+4,main,text-only (headline+caption),f1,0.9628140703517588
+4,main,text-only (headline+caption),auc,0.9944627442071785
+4,main,image+text (headline+caption),accuracy,0.9964757709251101
+4,main,image+text (headline+caption),precision,0.9959677419354839
+4,main,image+text (headline+caption),recall,0.9959677419354839
+4,main,image+text (headline+caption),f1,0.9959677419354839
+4,main,image+text (headline+caption),auc,0.9999652935534353
+4,main,surface features (LogReg),accuracy,0.7841409691629956
+4,main,surface features (LogReg),precision,0.7925407925407926
+4,main,surface features (LogReg),recall,0.6854838709677419
+4,main,surface features (LogReg),f1,0.7351351351351352
+4,main,surface features (LogReg),auc,0.8651922737139683
+4,main,headline length only (LogReg),accuracy,0.6440528634361233
+4,main,headline length only (LogReg),precision,0.5812720848056537
+4,main,headline length only (LogReg),recall,0.6633064516129032
+4,main,headline length only (LogReg),f1,0.6195856873822976
+4,main,headline length only (LogReg),auc,0.724217842899692
+4,cross-gen gpt-4.1 -> gpt-4.1,text-only,accuracy,0.9551422319474836
+4,cross-gen gpt-4.1 -> gpt-4.1,text-only,precision,0.9178571428571428
+4,cross-gen gpt-4.1 -> gpt-4.1,text-only,recall,0.9345454545454546
+4,cross-gen gpt-4.1 -> gpt-4.1,text-only,f1,0.9261261261261261
+4,cross-gen gpt-4.1 -> gpt-4.1,text-only,auc,0.9924996443306302
+4,cross-gen gpt-4.1 -> gpt-4.1,image-only,accuracy,0.9912472647702407
+4,cross-gen gpt-4.1 -> gpt-4.1,image-only,precision,0.989010989010989
+4,cross-gen gpt-4.1 -> gpt-4.1,image-only,recall,0.9818181818181818
+4,cross-gen gpt-4.1 -> gpt-4.1,image-only,f1,0.9854014598540146
+4,cross-gen gpt-4.1 -> gpt-4.1,image-only,auc,0.9994878361075544
+4,cross-gen gpt-4.1 -> gpt-4.1,image+text,accuracy,0.9923413566739606
+4,cross-gen gpt-4.1 -> gpt-4.1,image+text,precision,1.0
+4,cross-gen gpt-4.1 -> gpt-4.1,image+text,recall,0.9745454545454545
+4,cross-gen gpt-4.1 -> gpt-4.1,image+text,f1,0.9871086556169429
+4,cross-gen gpt-4.1 -> gpt-4.1,image+text,auc,0.9997040830843648
+4,cross-gen gpt-4.1 -> gemini,text-only,accuracy,0.9267441860465117
+4,cross-gen gpt-4.1 -> gemini,text-only,precision,0.8872549019607843
+4,cross-gen gpt-4.1 -> gemini,text-only,recall,0.8190045248868778
+4,cross-gen gpt-4.1 -> gemini,text-only,f1,0.851764705882353
+4,cross-gen gpt-4.1 -> gemini,text-only,auc,0.9706342630949094
+4,cross-gen gpt-4.1 -> gemini,image-only,accuracy,0.9930232558139535
+4,cross-gen gpt-4.1 -> gemini,image-only,precision,0.9864253393665159
+4,cross-gen gpt-4.1 -> gemini,image-only,recall,0.9864253393665159
+4,cross-gen gpt-4.1 -> gemini,image-only,f1,0.9864253393665159
+4,cross-gen gpt-4.1 -> gemini,image-only,auc,0.9996388587937883
+4,cross-gen gpt-4.1 -> gemini,image+text,accuracy,0.9941860465116279
+4,cross-gen gpt-4.1 -> gemini,image+text,precision,1.0
+4,cross-gen gpt-4.1 -> gemini,image+text,recall,0.9773755656108597
+4,cross-gen gpt-4.1 -> gemini,image+text,f1,0.988558352402746
+4,cross-gen gpt-4.1 -> gemini,image+text,auc,0.9998371323971987
+4,cross-gen gemini -> gemini,text-only,accuracy,0.9546511627906977
+4,cross-gen gemini -> gemini,text-only,precision,0.9375
+4,cross-gen gemini -> gemini,text-only,recall,0.8823529411764706
+4,cross-gen gemini -> gemini,text-only,f1,0.9090909090909091
+4,cross-gen gemini -> gemini,text-only,auc,0.9880256905940419
+4,cross-gen gemini -> gemini,image-only,accuracy,0.9953488372093023
+4,cross-gen gemini -> gemini,image-only,precision,0.9909502262443439
+4,cross-gen gemini -> gemini,image-only,recall,0.9909502262443439
+4,cross-gen gemini -> gemini,image-only,f1,0.9909502262443439
+4,cross-gen gemini -> gemini,image-only,auc,0.9997804827962242
+4,cross-gen gemini -> gemini,image+text,accuracy,0.9953488372093023
+4,cross-gen gemini -> gemini,image+text,precision,1.0
+4,cross-gen gemini -> gemini,image+text,recall,0.9819004524886877
+4,cross-gen gemini -> gemini,image+text,f1,0.9908675799086758
+4,cross-gen gemini -> gemini,image+text,auc,0.9999291879987819
+4,cross-gen gemini -> gpt-4.1,text-only,accuracy,0.9310722100656456
+4,cross-gen gemini -> gpt-4.1,text-only,precision,0.9453781512605042
+4,cross-gen gemini -> gpt-4.1,text-only,recall,0.8181818181818182
+4,cross-gen gemini -> gpt-4.1,text-only,f1,0.8771929824561403
+4,cross-gen gemini -> gpt-4.1,text-only,auc,0.985044814340589
+4,cross-gen gemini -> gpt-4.1,image-only,accuracy,0.9901531728665208
+4,cross-gen gemini -> gpt-4.1,image-only,precision,0.9925925925925926
+4,cross-gen gemini -> gpt-4.1,image-only,recall,0.9745454545454545
+4,cross-gen gemini -> gpt-4.1,image-only,f1,0.9834862385321101
+4,cross-gen gemini -> gpt-4.1,image-only,auc,0.9993967847488975
+4,cross-gen gemini -> gpt-4.1,image+text,accuracy,0.9934354485776805
+4,cross-gen gemini -> gpt-4.1,image+text,precision,1.0
+4,cross-gen gemini -> gpt-4.1,image+text,recall,0.9781818181818182
+4,cross-gen gemini -> gpt-4.1,image+text,f1,0.9889705882352942
+4,cross-gen gemini -> gpt-4.1,image+text,auc,0.9998634229620145
+4,"unseen generator (Claude, text only)",text-only,accuracy,0.9391179290508149
+4,"unseen generator (Claude, text only)",text-only,precision,0.9796511627906976
+4,"unseen generator (Claude, text only)",text-only,recall,0.9315825846579129
+4,"unseen generator (Claude, text only)",text-only,f1,0.955012398157988
+4,"unseen generator (Claude, text only)",text-only,auc,0.9883661950200783
+4,"unseen generator (Claude, text only)",text-only: recall on seen generators (test),recall,0.9193548387096774
+4,mismatched pairs,real text + real image,pred_fake_rate,0.0020161290322580645
+4,mismatched pairs,fake text + fake image,pred_fake_rate,0.9959677419354839
+4,mismatched pairs,real text + fake image,pred_fake_rate,0.7096774193548387
+4,mismatched pairs,fake text + real image,pred_fake_rate,0.1028225806451613
+4,style tier: standard,image-only,recall,0.995085995085995
+4,style tier: standard,image-only,n,407.0
+4,style tier: high,image-only,recall,1.0
+4,style tier: high,image-only,n,55.0
+4,style tier: low,image-only,recall,1.0
+4,style tier: low,image-only,n,34.0
+4,style tier: standard,image+text,recall,0.995085995085995
+4,style tier: standard,image+text,n,407.0
+4,style tier: high,image+text,recall,1.0
+4,style tier: high,image+text,n,55.0
+4,style tier: low,image+text,recall,1.0
+4,style tier: low,image+text,n,34.0

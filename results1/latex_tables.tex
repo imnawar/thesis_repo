@@ -1,0 +1,52 @@
+% ===== Table: main results (positive class = fake), mean ± std over 5 seeds =====
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Model & Acc. & Prec. & Rec. & F1 & AUC \\
+\midrule
+zero-shot (sim = fake score) & 0.671\,$\pm$\,0.009 & 0.622\,$\pm$\,0.012 & 0.663\,$\pm$\,0.038 & 0.641\,$\pm$\,0.012 & 0.731\,$\pm$\,0.006 \\
+surface features (LogReg) & 0.773\,$\pm$\,0.011 & 0.782\,$\pm$\,0.009 & 0.677\,$\pm$\,0.018 & 0.726\,$\pm$\,0.013 & 0.852\,$\pm$\,0.011 \\
+text-only & 0.945\,$\pm$\,0.004 & 0.944\,$\pm$\,0.003 & 0.930\,$\pm$\,0.011 & 0.937\,$\pm$\,0.005 & 0.990\,$\pm$\,0.001 \\
+text-only (headline+caption) & 0.972\,$\pm$\,0.003 & 0.967\,$\pm$\,0.006 & 0.969\,$\pm$\,0.006 & 0.968\,$\pm$\,0.003 & 0.996\,$\pm$\,0.001 \\
+image-only & 0.995\,$\pm$\,0.001 & 0.996\,$\pm$\,0.002 & 0.994\,$\pm$\,0.001 & 0.995\,$\pm$\,0.001 & 1.000\,$\pm$\,0.000 \\
+image+text & 0.996\,$\pm$\,0.002 & 0.995\,$\pm$\,0.003 & 0.996\,$\pm$\,0.003 & 0.995\,$\pm$\,0.002 & 1.000\,$\pm$\,0.000 \\
+image+text (headline+caption) & 0.998\,$\pm$\,0.001 & 0.997\,$\pm$\,0.002 & 0.997\,$\pm$\,0.002 & 0.997\,$\pm$\,0.001 & 1.000\,$\pm$\,0.000 \\
+\bottomrule
+\end{tabular}
+% zero-shot with similarity as REAL score: AUC = 0.269\,$\pm$\,0.006
+% headline length only: AUC = 0.702\,$\pm$\,0.017
+
+% ===== Table: cross-generator (AUC / F1) =====
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Train fakes & Test fakes & Text & Image & Full \\
+\midrule
+gpt-4.1 & gpt-4.1 & 0.992\,$\pm$\,0.001 & 1.000\,$\pm$\,0.000 & 1.000\,$\pm$\,0.000 \\
+gpt-4.1 & gemini & 0.979\,$\pm$\,0.006 & 1.000\,$\pm$\,0.000 & 1.000\,$\pm$\,0.000 \\
+gemini & gemini & 0.989\,$\pm$\,0.001 & 1.000\,$\pm$\,0.000 & 1.000\,$\pm$\,0.000 \\
+gemini & gpt-4.1 & 0.981\,$\pm$\,0.004 & 1.000\,$\pm$\,0.000 & 1.000\,$\pm$\,0.000 \\
+\midrule
+gpt-4.1 & gpt-4.1 (F1) & 0.926\,$\pm$\,0.004 & 0.990\,$\pm$\,0.003 & 0.993\,$\pm$\,0.004 \\
+gpt-4.1 & gemini (F1) & 0.870\,$\pm$\,0.011 & 0.987\,$\pm$\,0.001 & 0.988\,$\pm$\,0.002 \\
+gemini & gemini (F1) & 0.906\,$\pm$\,0.010 & 0.991\,$\pm$\,0.003 & 0.986\,$\pm$\,0.006 \\
+gemini & gpt-4.1 (F1) & 0.880\,$\pm$\,0.013 & 0.990\,$\pm$\,0.006 & 0.986\,$\pm$\,0.007 \\
+\bottomrule
+\end{tabular}
+
+% Unseen generator (Claude texts vs. real test texts), text-only: AUC = 0.988\,$\pm$\,0.000, recall (fake detection rate) = 0.928\,$\pm$\,0.002; recall on seen generators = 0.930\,$\pm$\,0.011
+
+% ===== Table: mismatched pairs (share predicted fake by the full model) =====
+\begin{tabular}{@{}lc@{}}
+\toprule
+Test pair & Predicted fake \\
+\midrule
+real text + real image & 0.004\,$\pm$\,0.002 \\
+fake text + fake image & 0.996\,$\pm$\,0.003 \\
+real text + fake image & 0.699\,$\pm$\,0.043 \\
+fake text + real image & 0.108\,$\pm$\,0.009 \\
+\bottomrule
+\end{tabular}
+
+% ===== Detection rate (recall on fakes) per style tier =====
+% standard: image-only 0.994\,$\pm$\,0.001, image+text 0.995\,$\pm$\,0.003, n = 421\,$\pm$\,16
+% high: image-only 1.000\,$\pm$\,0.000, image+text 1.000\,$\pm$\,0.000, n = 57\,$\pm$\,7
+% low: image-only 0.982\,$\pm$\,0.025, image+text 0.990\,$\pm$\,0.021, n = 23\,$\pm$\,6

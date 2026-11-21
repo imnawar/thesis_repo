@@ -1,0 +1,124 @@
+experiment,model,metric,mean,std,count
+main,zero-shot (sim = fake score),accuracy,0.6712129297473581,0.009431124837788074,5
+main,zero-shot (sim = fake score),precision,0.6220303593515188,0.011937331042969675,5
+main,zero-shot (sim = fake score),recall,0.6632971735692735,0.03792881007113952,5
+main,zero-shot (sim = fake score),f1,0.6412524517673527,0.011806058513583479,5
+main,zero-shot (sim = fake score),auc,0.7306476320079573,0.0063828844905979695,5
+main,zero-shot (sim = real score),auc,0.26935236799204265,0.006382884490597951,5
+main,text-only,accuracy,0.9445981653966603,0.00384539528311677,5
+main,text-only,precision,0.9440886368789532,0.003265553059771322,5
+main,text-only,recall,0.9301321034825095,0.010543302608488195,5
+main,text-only,f1,0.9370293932557765,0.005289898049831605,5
+main,text-only,auc,0.9895248427139466,0.0007256091110966167,5
+main,image-only,accuracy,0.9953998360176664,0.0009554948125250684,5
+main,image-only,precision,0.9955889344523283,0.001715123472345248,5
+main,image-only,recall,0.9940249267314932,0.0013443899749602836,5
+main,image-only,f1,0.99480539422374,0.0011075937745474824,5
+main,image-only,auc,0.9998816091498348,5.513661227658635e-05,5
+main,image+text,accuracy,0.9957404950858253,0.0018476300871131004,5
+main,image+text,precision,0.9948440739947874,0.002936341291843434,5
+main,image+text,recall,0.9956393875814051,0.003493645316866716,5
+main,image+text,f1,0.9952362858382889,0.001962523462265808,5
+main,image+text,auc,0.9999087931909809,4.020981831143294e-05,5
+main,text-only (headline+caption),accuracy,0.9716760057828134,0.002924116182583026,5
+main,text-only (headline+caption),precision,0.9673583829070461,0.005597281916167771,5
+main,text-only (headline+caption),recall,0.9688775950953736,0.006267340851806932,5
+main,text-only (headline+caption),f1,0.9680975351751895,0.003343869697752191,5
+main,text-only (headline+caption),auc,0.9955526444687951,0.0011099670843026444,5
+main,image+text (headline+caption),accuracy,0.9975163333822831,0.0011639291921186606,5
+main,image+text (headline+caption),precision,0.9972120941507534,0.0022366481317415417,5
+main,image+text (headline+caption),recall,0.9972207732680083,0.0022405117806586577,5
+main,image+text (headline+caption),f1,0.9972137375619617,0.0012858354996626341,5
+main,image+text (headline+caption),auc,0.9999617644884322,2.7153076243237973e-05,5
+main,surface features (LogReg),accuracy,0.772876783445495,0.01098561811240312,5
+main,surface features (LogReg),precision,0.7816429168368872,0.00888228438555231,5
+main,surface features (LogReg),recall,0.6772824962786681,0.018473387215667623,5
+main,surface features (LogReg),f1,0.7256601182208671,0.013359249195831016,5
+main,surface features (LogReg),auc,0.8517677178869851,0.0113740568405798,5
+main,headline length only (LogReg),accuracy,0.6423299362481524,0.01525709268487261,5
+main,headline length only (LogReg),precision,0.6034441113529218,0.031971423229044414,5
+main,headline length only (LogReg),recall,0.5954449286531901,0.1292211767724095,5
+main,headline length only (LogReg),f1,0.5897670086418406,0.0674445699799837,5
+main,headline length only (LogReg),auc,0.7017913805546115,0.017094834092727683,5
+cross-gen gpt-4.1 -> gpt-4.1,text-only,accuracy,0.9536862659421799,0.003309663287673453,5
+cross-gen gpt-4.1 -> gpt-4.1,text-only,precision,0.9212584240060859,0.0026339642300846184,5
+cross-gen gpt-4.1 -> gpt-4.1,text-only,recall,0.931719877468832,0.007242092095612948,5
+cross-gen gpt-4.1 -> gpt-4.1,text-only,f1,0.9264483808521833,0.004050572806262311,5
+cross-gen gpt-4.1 -> gpt-4.1,text-only,auc,0.9919208402454049,0.0005450020913892176,5
+cross-gen gpt-4.1 -> gpt-4.1,image-only,accuracy,0.9936618750783331,0.0019551802057096615,5
+cross-gen gpt-4.1 -> gpt-4.1,image-only,precision,0.9915119967882058,0.004104417496122681,5
+cross-gen gpt-4.1 -> gpt-4.1,image-only,recall,0.9882145982983683,0.006211388359933122,5
+cross-gen gpt-4.1 -> gpt-4.1,image-only,f1,0.9898467001722713,0.0032561043631100673,5
+cross-gen gpt-4.1 -> gpt-4.1,image-only,auc,0.9997672167551682,0.0001763798108420364,5
+cross-gen gpt-4.1 -> gpt-4.1,image+text,accuracy,0.9956079969631775,0.002614432085902839,5
+cross-gen gpt-4.1 -> gpt-4.1,image+text,precision,0.9930948794533215,0.00495205874273318,5
+cross-gen gpt-4.1 -> gpt-4.1,image+text,recall,0.9928109850324518,0.010618476166052588,5
+cross-gen gpt-4.1 -> gpt-4.1,image+text,f1,0.9929123934179719,0.004360486933396793,5
+cross-gen gpt-4.1 -> gpt-4.1,image+text,auc,0.9998666173633473,0.00010110433845408802,5
+cross-gen gpt-4.1 -> gemini,text-only,accuracy,0.9353078697148197,0.005562360935178671,5
+cross-gen gpt-4.1 -> gemini,text-only,precision,0.8891488513769759,0.0060972846870264745,5
+cross-gen gpt-4.1 -> gemini,text-only,recall,0.8524571109847902,0.022396047268143156,5
+cross-gen gpt-4.1 -> gemini,text-only,f1,0.8702638651013725,0.01096523731327618,5
+cross-gen gpt-4.1 -> gemini,text-only,auc,0.9788754018281592,0.005587996267423513,5
+cross-gen gpt-4.1 -> gemini,image-only,accuracy,0.9935967894126175,0.0006432138208774617,5
+cross-gen gpt-4.1 -> gemini,image-only,precision,0.988972214498124,0.004781768652026804,5
+cross-gen gpt-4.1 -> gemini,image-only,recall,0.9859221937849114,0.0038077380901388185,5
+cross-gen gpt-4.1 -> gemini,image-only,f1,0.9874302884859727,0.0008391028849494386,5
+cross-gen gpt-4.1 -> gemini,image-only,auc,0.9997274159307855,6.953756575452321e-05,5
+cross-gen gpt-4.1 -> gemini,image+text,accuracy,0.9940546534856768,0.001288748479789715,5
+cross-gen gpt-4.1 -> gemini,image+text,precision,0.9907198877831995,0.006249571068931323,5
+cross-gen gpt-4.1 -> gemini,image+text,recall,0.9860000815948344,0.0065888715187548946,5
+cross-gen gpt-4.1 -> gemini,image+text,f1,0.9883254530771728,0.0023632375247932486,5
+cross-gen gpt-4.1 -> gemini,image+text,auc,0.9997822910922792,0.0001025920814903036,5
+cross-gen gemini -> gemini,text-only,accuracy,0.9522759879000022,0.006168077704369434,5
+cross-gen gemini -> gemini,text-only,precision,0.9159037279825479,0.02701341526094758,5
+cross-gen gemini -> gemini,text-only,recall,0.8967429163343692,0.032345239566898505,5
+cross-gen gemini -> gemini,text-only,f1,0.9055099517864141,0.01009780948728084,5
+cross-gen gemini -> gemini,text-only,auc,0.9894017361431657,0.0010636578651855486,5
+cross-gen gemini -> gemini,image-only,accuracy,0.9952746574350562,0.001625604034764402,5
+cross-gen gemini -> gemini,image-only,precision,0.9925834841883138,0.005421264605021264,5
+cross-gen gemini -> gemini,image-only,recall,0.9887879554742025,0.00272237321563765,5
+cross-gen gemini -> gemini,image-only,f1,0.9906766432197246,0.0034031667522631333,5
+cross-gen gemini -> gemini,image-only,auc,0.999848685864662,4.986646921664464e-05,5
+cross-gen gemini -> gemini,image+text,accuracy,0.9930782529010089,0.0030946445936257715,5
+cross-gen gemini -> gemini,image+text,precision,0.9924211579533573,0.006352481797830262,5
+cross-gen gemini -> gemini,image+text,recall,0.9804812686969274,0.005824478693480365,5
+cross-gen gemini -> gemini,image+text,f1,0.9864121842199765,0.005785817260568292,5
+cross-gen gemini -> gemini,image+text,auc,0.999787971722079,0.00015173112252647646,5
+cross-gen gemini -> gpt-4.1,text-only,accuracy,0.9287862390911439,0.0070688314512796354,5
+cross-gen gemini -> gpt-4.1,text-only,precision,0.9318331288017918,0.017864226487974557,5
+cross-gen gemini -> gpt-4.1,text-only,recall,0.8343131752970562,0.03360027298049325,5
+cross-gen gemini -> gpt-4.1,text-only,f1,0.8798148105279384,0.012965232492331218,5
+cross-gen gemini -> gpt-4.1,text-only,auc,0.9807219924360707,0.003786158881630934,5
+cross-gen gemini -> gpt-4.1,image-only,accuracy,0.9938637160546697,0.0033831236080230135,5
+cross-gen gemini -> gpt-4.1,image-only,precision,0.9942963438915463,0.003980407631679283,5
+cross-gen gemini -> gpt-4.1,image-only,recall,0.9859357382038774,0.008956719240575754,5
+cross-gen gemini -> gpt-4.1,image-only,f1,0.9900847683487195,0.005625683036288201,5
+cross-gen gemini -> gpt-4.1,image-only,auc,0.9997266466962562,0.00020640168242686184,5
+cross-gen gemini -> gpt-4.1,image+text,accuracy,0.991212726190323,0.004763474061622034,5
+cross-gen gemini -> gpt-4.1,image+text,precision,0.9944192873101635,0.004627796348073209,5
+cross-gen gemini -> gpt-4.1,image+text,recall,0.9776164863428225,0.011913739654161799,5
+cross-gen gemini -> gpt-4.1,image+text,f1,0.9859236842018916,0.007465747468745007,5
+cross-gen gemini -> gpt-4.1,image+text,auc,0.9996123969213129,0.0003675703702892862,5
+"unseen generator (Claude, text only)",text-only,accuracy,0.9363988573308746,0.0019443661483387153,5
+"unseen generator (Claude, text only)",text-only,precision,0.9798576390491712,0.0010905829424205614,5
+"unseen generator (Claude, text only)",text-only,recall,0.9278507256392536,0.0022711370732764226,5
+"unseen generator (Claude, text only)",text-only,f1,0.9531440536488491,0.001365505730571527,5
+"unseen generator (Claude, text only)",text-only,auc,0.9880400966923963,0.0003601753200379404,5
+"unseen generator (Claude, text only)",text-only: recall on seen generators (test),recall,0.9301321034825095,0.010543302608488195,5
+mismatched pairs,real text + real image,pred_fake_rate,0.003971487418504704,0.0023865536657311165,5
+mismatched pairs,fake text + fake image,pred_fake_rate,0.9956393875814051,0.003493645316866716,5
+mismatched pairs,real text + fake image,pred_fake_rate,0.6990695304537639,0.04267384628269337,5
+mismatched pairs,fake text + real image,pred_fake_rate,0.1082230522916042,0.00924609819556258,5
+style tier: standard,image-only,recall,0.9938551155245328,0.0011352097137241632,5
+style tier: standard,image-only,n,421.4,16.410362579784753,5
+style tier: high,image-only,recall,1.0,0.0,5
+style tier: high,image-only,n,56.6,6.730527468185534,5
+style tier: low,image-only,recall,0.9817805383022774,0.024990943067505447,5
+style tier: low,image-only,n,23.2,6.260990336999411,5
+style tier: standard,image+text,recall,0.9953177686681565,0.003233368161355477,5
+style tier: standard,image+text,n,421.4,16.410362579784753,5
+style tier: high,image+text,recall,1.0,0.0,5
+style tier: high,image+text,n,56.6,6.730527468185534,5
+style tier: low,image+text,recall,0.9904761904761905,0.021295885499998043,5
+style tier: low,image+text,n,23.2,6.260990336999411,5
